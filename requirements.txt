@@ -9,3 +9,4 @@ joblib
 matplotlib
 altair
 requests
+scikit-learn
