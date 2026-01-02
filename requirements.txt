@@ -6,3 +6,6 @@ folium
 streamlit-folium
 tensorflow
 joblib
+matplotlib
+altair
+requests
